@@ -13,8 +13,6 @@ fs.writeFileSync(`/output/${id}.out`,out.join('\\n')+'\\n');
 """
 
 if __name__ == "__main__":
-    with open("entry.txt", "w", encoding="utf-8", newline="\n") as f:
-        f.write(CODE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(CODE)
